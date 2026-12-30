@@ -1,0 +1,36 @@
+# Runtime user data & secrets (NEVER commit!)
+data/
+exports/
+*.db
+*.db-wal
+*.db-shm
+.secret_key
+*.log
+.env
+.env.*
+
+# Build outputs & packaged binaries (upload to GitHub Releases instead)
+build/
+dist/
+dist_installer/
+*.zip
+*.exe
+*.msi
+LabELN.spec
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
